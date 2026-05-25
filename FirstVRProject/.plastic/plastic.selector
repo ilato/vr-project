@@ -1,0 +1,3 @@
+repository "FirstVRProject/FirstVRProject@4674158738113@cloud"
+  path "/"
+    smartbranch "/main/italo"
